@@ -1,0 +1,11 @@
+[project]
+name = "least-squares-regression-lesson"
+version = "0.1.0"
+description = "Least squares regression lesson with backpropagation"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "jupyter",
+]
